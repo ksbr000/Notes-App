@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes </title>
+    <meta name="description" content="">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="nav">
+        <header>Elegant Notes</header>
+        <p>Store your thoughts and ideas in style</p>
+    </div>
+
+    <!--Search and filter-->
+    <div class="tool-bar">
+        <input name = "SearchBar" type="text" class="search-bar" placeholder="Search titles...">
+        <select name="notes-type" id="filter">
+            <option class="option" value="All Notes">All notes</option>
+            <option class="option"value="Ideas">Ideas</option>
+            <option class="option"value="Reminder">Reminders</option>
+            <option class="option"value="Work">Work</option>
+            <option class="option"value="Personal">Personal</option>
+        </select>
+        <button onclick="addNote()"> 
+            <img src="add.svg" alt="add button">
+            Add
+        </button>
+    </div>
+
+    <!--Notes Container-->
+    <div class="notes-container">
+        <!-- <div class="note">
+            <h2>Title</h2> 
+            <p class = "note-content">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sapiente, similique.</p>
+            <div class="typeDate">
+                <div class="type-work">
+                    <img src="work.svg" alt="">
+                    <p>Work</p>
+                </div>
+                <p>03-02-2026, 15:41</p>
+            </div>
+            <img src="delete.svg" alt="delete button">
+        </div> -->
+
+    </div>
+
+
+<div class="overlay"></div>
+
+
+    <!--Modal Container-->
+    <div class="modal-container">
+        <!--Modal head-->
+        <div class="modal-head">
+            <p>New Note</p>
+            <img id="closeButton" src="close.svg" alt="close-button">
+        </div>
+        <!--modal title input-->
+       
+        <div class="modal-bottom">
+             <div class="modal-title-container">
+            <label for="modal-title">Title</label>
+            <input name="modal-title" type="text">
+        </div>
+        <!--modal content input-->
+        <div class="modal-content-container">
+            <label for="modal-content">Content</label>
+            <textarea name="modal-content" id=""></textarea>
+        </div>
+        <!--Tags container-->
+        <div class="tag-complete-container">
+            <p>Tags</p>
+        <div class="modal-tags-container">
+            <div id="workTag" class="tag work-tag">
+                <img src="work.svg" alt="work-tag">
+                <img id="work-active" src="work-active.svg" alt="work-tag">
+                <p>Work</p>
+            </div>
+            <div id="personalTag" class="tag personal-tag">
+                <img src="personal.svg" alt="personal-tag">
+                <img id="personal-active" src="personal-active.svg" alt="personal-tag">
+
+                <p>Personal</p>
+            </div>
+            <div id="ideasTag" class="tag ideas-tag">
+                <img src="bulbprimary.svg" alt="ideas-tag">
+                <img id="ideas-active" src="ideas-active.svg" alt="iddeas-tag">
+
+                <p>Ideas</p>
+            </div>
+            <div id="reminderTag" class="tag reminder-tag">
+                <img src="reminder.svg" alt="reminder-tag">
+                <img id="reminder-active" src="bell-active.svg" alt="reminder-tag">
+
+                <p>Reminder</p>
+            </div>
+        </div>
+        </div>
+        <button class="note-save">
+            Save Note
+        </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
